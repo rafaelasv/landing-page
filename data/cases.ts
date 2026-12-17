@@ -295,8 +295,8 @@ export const CASES: Case[] = [
     "num": "08",
     "slug": "case-08",
     "category": "Full-stack · IA",
-    "title": "Mapa do Hub + CTO Hub: painel operacional com assistente de IA",
-    "lead": "Painel único para a operação de uma edtech: mapa vivo dos sistemas, pendências, ocorrências com escalada automática, monitores de disponibilidade e um assistente de IA que sugere ações, mas só executa o que uma pessoa aprova.",
+    "title": "Mapa do Hub: agentes de IA com aprovação humana",
+    "lead": "Plataforma interna de uma edtech em que agentes de IA leem, analisam e propõem, e uma pessoa aprova antes de qualquer ação. Cada agente tem instruções, acesso por recurso, teto de gasto e rotinas agendadas. Junto vêm pendências, ocorrências e wiki do time.",
     "role": "Desenvolvedora Full-Stack",
     "period": null,
     "type": "Freelance",
@@ -336,6 +336,6 @@ export const CASES: Case[] = [
       }
     ],
     "links": [],
-    "shortTitle": "Mapa do Hub + CTO Hub"
+    "shortTitle": "Mapa do Hub"
   }
 ];
