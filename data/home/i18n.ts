@@ -30,6 +30,7 @@ export const i18n = {
     projects: [
       { title: 'Mapa do Hub + CTO Hub', short: 'Painel único de uma edtech: mapa dos sistemas, pendências, ocorrências e um assistente de IA que só executa o que uma pessoa aprova.' },
       { title: 'Agente de triagem de candidatos via WhatsApp', short: 'Agente no WhatsApp que conduz a triagem do primeiro contato à classificação, com extração de 18 campos curriculares por IA.' },
+      { title: 'Observabilidade do Hub: logs, traces e alertas', short: 'Stack de observabilidade self-hosted para uma plataforma de recrutamento com WhatsApp e IA: logs, traces e métricas via OpenTelemetry no Grafana e na suíte Victoria, com um correlation id que acompanha cada mensagem entre os serviços. Alertas como código, teste sintético diário e dados pessoais mascarados nos logs.' },
       { title: 'Automação de download de NFS-e', short: 'Baixa NFS-e do Portal Nacional para várias empresas a partir de uma planilha.' },
       { title: 'Saigom Contabilidade', short: 'Site institucional com design limpo e navegação direta.' },
       { title: 'Redesign do site do Scaldini Garcia', short: 'Redesign com foco em credibilidade e contato com o escritório.' },
@@ -77,6 +78,7 @@ export const i18n = {
     projects: [
       { title: 'Mapa do Hub + CTO Hub', short: 'Single dashboard for an edtech: system map, pending items, incidents and an AI assistant that only runs what a person approves.' },
       { title: 'WhatsApp candidate screening agent', short: 'WhatsApp agent that runs screening from first contact to classification, with AI extraction of 18 résumé fields.' },
+      { title: 'Hub observability: logs, traces and alerts', short: 'Self-hosted observability stack for a recruiting platform with WhatsApp and AI: logs, traces and metrics through OpenTelemetry into Grafana and the Victoria suite, with a correlation id that follows each message across services. Alerts as code, a daily synthetic test and personal data masked in logs.' },
       { title: 'NFS-e invoice download automation', short: "Downloads NFS-e invoices from Brazil's national portal for multiple companies from a spreadsheet." },
       { title: 'Saigom Contabilidade', short: 'Corporate website with a clean design and straightforward navigation.' },
       { title: 'Scaldini Garcia website redesign', short: 'Redesign focused on credibility and making it easy to contact the firm.' },
