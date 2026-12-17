@@ -19,12 +19,12 @@ export const NAV = [
 
 // Projetos: título e resumo vêm de i18n.projects[i]. Coloque as imagens em public/images/.
 export const PROJECTS = [
-  { img: "/images/mapa-hub.png", tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Cloudflare Workers", "Docker", "CI/CD", "LLM (Claude)"], href: "/cases#case-08" as string | null },
+  { img: "/images/observabilidade-hub.png", tech: ["OpenTelemetry", "Grafana", "VictoriaMetrics", "VictoriaLogs", "Vector", "Docker", "Tailscale"], href: null as string | null },
+  { img: "/images/mapa-hub.png", tech: ["Next.js", "TypeScript", "PostgreSQL", "Drizzle", "Cloudflare Workers", "Docker", "CI/CD", "LLM (Claude)"], href: "/cases#case-08" },
   { img: "/images/hub-escola.png", tech: ["n8n", "Evolution API", "DeepSeek", "Redis", "PostgreSQL"], href: "/cases#case-06" },
   { img: "/images/baixa_nfse.png", tech: ["Python", "Selenium", "openpyxl"], href: "/cases#case-03" },
   { img: "/images/saigom-screenshot.png", tech: ["React", "JavaScript", "Vercel"], href: "https://saigom-contabilidade.vercel.app/" },
   { img: "/images/scaldini-screenshot.png", tech: ["Wix"], href: "https://www.scaldinigarcia.com.br/" },
-  { img: "/images/observabilidade-hub.png", tech: ["OpenTelemetry", "Grafana", "VictoriaMetrics", "VictoriaLogs", "Vector", "Docker", "Tailscale"], href: null },
 ];
 
 // Ferramentas: a ordem bate com i18n.toolsUse. "abbr" escolhe o ícone em data/tool-icons.ts.
