@@ -28,12 +28,12 @@ export const i18n = {
     ghAlt: (t: number, a: number) => 'Gráfico de contribuições do último ano: ' + t + ' contribuições em ' + a + ' dias', ghAltNone: 'Gráfico de contribuições do GitHub',
     tip: (n: number, dd: string) => (n === 0 ? 'sem contribuições' : n + (n === 1 ? ' contribuição' : ' contribuições')) + ' em ' + dd,
     projects: [
+      { title: 'Observabilidade do Hub: logs, traces e alertas', short: 'Stack de observabilidade self-hosted para uma plataforma de recrutamento com WhatsApp e IA: logs, traces e métricas via OpenTelemetry no Grafana e na suíte Victoria, com um correlation id que acompanha cada mensagem entre os serviços. Alertas como código, teste sintético diário e dados pessoais mascarados nos logs.' },
       { title: 'Mapa do Hub: agentes de IA com aprovação humana', short: 'Plataforma interna de uma edtech em que agentes de IA leem, analisam e propõem, e uma pessoa aprova antes de qualquer ação. Cada agente tem instruções, acesso por recurso, teto de gasto e rotinas agendadas. Junto vêm pendências, ocorrências e wiki do time.' },
       { title: 'Agente de triagem de candidatos via WhatsApp', short: 'Agente no WhatsApp que conduz a triagem do primeiro contato à classificação, com extração de 18 campos curriculares por IA.' },
       { title: 'Automação de download de NFS-e', short: 'Baixa NFS-e do Portal Nacional para várias empresas a partir de uma planilha.' },
       { title: 'Saigom Contabilidade', short: 'Site institucional com design limpo e navegação direta.' },
       { title: 'Redesign do site do Scaldini Garcia', short: 'Redesign com foco em credibilidade e contato com o escritório.' },
-      { title: 'Observabilidade do Hub: logs, traces e alertas', short: 'Stack de observabilidade self-hosted para uma plataforma de recrutamento com WhatsApp e IA: logs, traces e métricas via OpenTelemetry no Grafana e na suíte Victoria, com um correlation id que acompanha cada mensagem entre os serviços. Alertas como código, teste sintético diário e dados pessoais mascarados nos logs.' },
     ],
     toolsUse: ['scripts e automação', 'APIs e backend', 'banco de dados', 'interfaces', 'apps e sites', 'tipagem no front e back', 'fluxos e integrações', 'automação de navegador', 'agentes e extração de dados', 'versionamento', 'deploy', 'protótipos'],
     jobs: [
@@ -76,12 +76,12 @@ export const i18n = {
     ghAlt: (t: number, a: number) => 'Contribution graph for the last year: ' + t + ' contributions on ' + a + ' days', ghAltNone: 'GitHub contribution graph',
     tip: (n: number, dd: string) => (n === 0 ? 'no contributions' : n + (n === 1 ? ' contribution' : ' contributions')) + ' on ' + dd,
     projects: [
+      { title: 'Hub observability: logs, traces and alerts', short: 'Self-hosted observability stack for a recruiting platform with WhatsApp and AI: logs, traces and metrics through OpenTelemetry into Grafana and the Victoria suite, with a correlation id that follows each message across services. Alerts as code, a daily synthetic test and personal data masked in logs.' },
       { title: 'Mapa do Hub: AI agents with human approval', short: 'Internal platform for an edtech where AI agents read, analyze and propose, and a person approves before any action. Each agent has instructions, per-resource access, a spending cap and scheduled routines. It also includes pending items, incidents and a team wiki.' },
       { title: 'WhatsApp candidate screening agent', short: 'WhatsApp agent that runs screening from first contact to classification, with AI extraction of 18 résumé fields.' },
       { title: 'NFS-e invoice download automation', short: "Downloads NFS-e invoices from Brazil's national portal for multiple companies from a spreadsheet." },
       { title: 'Saigom Contabilidade', short: 'Corporate website with a clean design and straightforward navigation.' },
       { title: 'Scaldini Garcia website redesign', short: 'Redesign focused on credibility and making it easy to contact the firm.' },
-      { title: 'Hub observability: logs, traces and alerts', short: 'Self-hosted observability stack for a recruiting platform with WhatsApp and AI: logs, traces and metrics through OpenTelemetry into Grafana and the Victoria suite, with a correlation id that follows each message across services. Alerts as code, a daily synthetic test and personal data masked in logs.' },
     ],
     toolsUse: ['scripts and automation', 'APIs and backend', 'database', 'interfaces', 'apps and sites', 'typing on front and back end', 'flows and integrations', 'browser automation', 'agents and data extraction', 'version control', 'deploy', 'prototypes'],
     jobs: [
